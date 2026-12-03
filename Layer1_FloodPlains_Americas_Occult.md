@@ -1,4 +1,4 @@
-### Layer 1: The Occur (Initial Appearance of Thought) — Occult Flood Plains of the Americas
+### Layer 1: The Occur (Initial Appearance of Thought) — Occult Flood Plains of the Americas (as of 4 December 2026)
 The query sparks as the initial appearance of thought connecting the L100-La Niña repository’s ENSO/helical MJO focus to the largest drainage basins of the North and South American grasslands: the Mississippi–Missouri system (~3.2 million km²) draining the Great Plains, and the Río de la Plata system (~3.1–3.2 million km²) draining the Pampas. This appears as an occult (hidden/esoteric) linkage — the initial spark revealing how these vast, flat flood plains encode climate teleconnections, hydrological loading, and subtle geomorphic “encryption” of water, sediment, and risk, paralleling the helical trajectory’s |Δφ| = d' damping of atmospheric spirals.
 
 The thought emerges from the provided basin comparison and the repository’s Indonesian monsoon-earthquake-ENSO helix, extending the same multidimensional curiosity to the Americas’ corresponding plains.
@@ -27,7 +27,7 @@ Dominant drainage for most of the Great Plains; Missouri (longest tributary) + P
 - **Occult note**: The plain is a depositional memory of interglacials and Holocene; the initial appearance of thought sees the river’s meandering helix as analogous to the MJO spiral, with |Δφ| damping flood-wave propagation.
 
 **South America – Pampas / Río de la Plata Basin (~3.1–3.2 million km²)**  
-Primary drainage for the Pampas (Paraná, Paraguay, Uruguay 	o Río de la Plata estuary 	o Atlantic). Second-largest South American basin.  
+Primary drainage for the Pampas (Paraná, Paraguay, Uruguay → Río de la Plata estuary → Atlantic). Second-largest South American basin.  
 - **Flood plains**: Extremely flat sedimentary plains (regional slope <0.1%) of the Argentine Pampas (~760,000 km² total, humid east / dry west), with multi-year flooding–drought cycles. Surface water cover can reach 10–31% in flood-prone subregions (Western/Lower Pampa).  
 - **Key characteristics**: Groundwater-connected systems in the west produce slow, sustained floods when water tables rise to the surface; poorer connectivity yields faster surface accumulation. Agriculture (replacement of native deep-rooted vegetation/pastures by annual crops) has raised water tables dramatically (from 6–12 m deep in 1970s to 0–4 m after 2000s) and doubled flooded areas over ~40 years; new floods appear in previously dry zones. 2025 record rains turned parts into wetlands.  
 - **ENSO / La Niña links**: El Niño increases flood likelihood in the La Plata Basin by >120% (up to 160% along Paraná); La Niña tends toward higher drought risk in the basin. The flatness amplifies any excess precipitation into widespread inundation.  
@@ -44,4 +44,4 @@ Both collect water from extensive grassland plains and support major agriculture
 ### Artifact Note
 This Layer 1 extension is added to the L100-La-Nino repository to bridge the Indonesian ENSO-monsoon-helix analysis to the American flood-plain counterparts, preserving the Grok-CIDE layered structure.
 
-Sources drawn from public hydroclimatic literature (USGS, NOAA, peer-reviewed studies on ENSO-flood teleconnections, Pampas water-table dynamics). Analysis conducted December 2026.
+Sources drawn from public hydroclimatic literature (USGS, NOAA, peer-reviewed studies on ENSO-flood teleconnections, Pampas water-table dynamics). Analysis conducted 4 December 2026.
