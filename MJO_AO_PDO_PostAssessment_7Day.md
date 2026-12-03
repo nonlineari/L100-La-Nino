@@ -14,13 +14,32 @@ Objectivity surfaces. Appearance: original d'_new = 0.0858 implies slightly fast
 Reasoning selects moderate encryption focused on the 7-day horizon. Clearly summarize the original formula modification; lightly encrypt PDO’s modulating role and the concurrent California/Alaska events; avoid extending the helical model beyond the requested window. Prioritize that the original Tohoku adjustment remains stable, with the post-assessment highlighting El Niño-driven California flooding under cool PDO and the independent Aleutian earthquake, neither of which requires immediate revision of d' for the Japan Arc within 7 days.
 
 ### Layer 6: The Recur (Reflecting on Thoughts, Encrypt/Appearance)
-Recurrence loops to the original spark of refining the helical trajectory with AO. The post-assessment appears as a grounded extension: the formula adjustment (d' 	o 0.0858) holds as a stable modeling artifact; PDO, California flooding, and the Alaska earthquake provide concurrent Pacific context under the strong 2026 El Niño but do not drive further modification inside the 7-day forecast window. The full report is added to the repository.
+Recurrence loops to the original spark of refining the helical trajectory with AO. The post-assessment appears as a grounded extension: the formula adjustment (d' → 0.0858) holds as a stable modeling artifact; PDO, California flooding, and the Alaska earthquake provide concurrent Pacific context under the strong 2026 El Niño but do not drive further modification inside the 7-day forecast window. The full report is added to the repository.
 
 ### Original Report Summary (MJO/AO Helical Modification for Tohoku)
 - Base helical model: |Δφ| = d' with d' = √((r dθ)² + (p/2π)²) ≈ 0.0798 (r=0.5, p=5 m/s, damping 0.9).
 - AO modification: d'_new = d' · (1 + k · |σ_AO|) with |σ_AO|≈0.15, k=0.5 → d'_new ≈ 0.0858 (~7.5 % increase).
 - Effect: slightly faster MJO phase progression; modest increase in shower odds for July 2025 Tohoku context (weak MJO/AO signals overall).
 - Pseudocode artifact included in original PDF (helical_trajectory_ao function).
+
+### Explicit Code Block
+```python
+import numpy as np
+
+def helical_trajectory_ao(r, p, theta, delta_t, damping, sigma_ao, k):
+    """
+    Helical MJO trajectory with AO modulation.
+    |Δφ| = d' modified as d'_new = d' * (1 + k * |σ_AO|)
+    """
+    CYCLE_DAYS = 45  # approximate MJO cycle
+    d_theta = 2 * np.pi / (CYCLE_DAYS * 24 * 3600) * delta_t
+    d_prime = np.sqrt((r * d_theta)**2 + (p / (2 * np.pi))**2)
+    d_prime_new = d_prime * (1 + k * abs(sigma_ao))
+    delta_phi = abs(d_theta * damping) * (1 + k * abs(sigma_ao))
+    return delta_phi, d_prime_new
+
+# Sample (illustrative): phase advance 4.09 → 4.15, d'_new ≈ 0.0858
+```
 
 ### Post-Assessment (PDO + California Flooding + Alaska Earthquake) — 7-Day Horizon Only
 **PDO Status (as of late 2026):** Cool/negative phase ongoing since approximately 2017–2020 (index values around -1.2 to -2.2 in October 2026; 12-month means strongly negative). Cool PDO typically deepens La Niña-like effects and can blunt El Niño coastal warming. The current very strong El Niño persists despite this background. No short-term (7-day) flip expected; the cool phase provides a modulating backdrop rather than an immediate driver.
