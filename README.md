@@ -2,6 +2,10 @@
 
 Layered explorations (Grok-CIDE architecture) of La Niña/El Niño, ENSO teleconnections, helical Madden–Julian Oscillation (MJO) trajectories (|Δφ| = d'), Arctic Oscillation (AO) and Pacific Decadal Oscillation (PDO) modulations, and corresponding flood-plain dynamics in the Americas.
 
+### License
+This repository is licensed under the **MIT License** (see `LICENSE`).  
+The MIT License is compatible with the MIT and Apache-2.0 licenses commonly used by post-quantum cryptographic primitives (for example `liboqs-python`). Any future inclusion of such libraries remains under their respective licenses.
+
 ### Core Artifacts
 - `Layer 1The Occur Initial.md` — original Layer 1 note (July 2025 forecast for Java and Sumatra; historical, viewed from 4 December 2026)
 - `import numpy as np 202.py` — helical trajectory model (|Δφ| = d')
